@@ -1,0 +1,53 @@
+RRB NTPC Questions Template
+============================
+
+Instructions:
+1. Add your questions below in the specified format
+2. Each question should have: text, 4 options, correct answer index (0-3), subject, marks
+3. Run the import script to add these to the database
+
+Format:
+Q: [Question text]
+A: [Option 1]
+B: [Option 2]
+C: [Option 3]
+D: [Option 4]
+Correct: [0/1/2/3]
+Subject: [Subject name]
+Marks: [1/2]
+---
+
+Example Questions:
+==================
+
+Q: Which country will host the 2034 FIFA World Cup?
+A: Saudi Arabia
+B: Brazil
+C: Russia
+D: Qatar
+Correct: 0
+Subject: Current Affairs
+Marks: 1
+---
+
+Q: The number 977340 is divisible by:
+A: 35
+B: 24
+C: 37
+D: 34
+Correct: 1
+Subject: Mathematics
+Marks: 1
+---
+
+Q: Which Article of the Indian Constitution automatically suspends Fundamental Rights during emergencies?
+A: 359
+B: 356
+C: 352
+D: 358
+Correct: 3
+Subject: Polity
+Marks: 1
+---
+
+[Add more questions below following the same format]

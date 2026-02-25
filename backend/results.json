@@ -1,0 +1,80 @@
+[
+  {
+    "mockTestId": "rrb_ntpc_previous_year_paper_01",
+    "score": 0,
+    "total": 100,
+    "answers": {
+      "100": 2
+    },
+    "timeTaken": 9,
+    "userId": "1771612746255",
+    "_id": "1771613263193",
+    "createdAt": "2026-02-20T18:47:43.193Z"
+  },
+  {
+    "mockTestId": "upsc_ias_2026",
+    "score": 1,
+    "total": 100,
+    "answers": {
+      "100": 1
+    },
+    "timeTaken": 9,
+    "userId": "1771612746255",
+    "_id": "1771613889191",
+    "createdAt": "2026-02-20T18:58:09.191Z"
+  },
+  {
+    "mockTestId": "rrb_ntpc_mocktest_3",
+    "score": 1,
+    "total": 100,
+    "answers": {
+      "25": 3,
+      "100": 2
+    },
+    "timeTaken": 68,
+    "userId": "1771612746255",
+    "_id": "1771614638492",
+    "createdAt": "2026-02-20T19:10:38.492Z"
+  },
+  {
+    "mockTestId": "rrb_ntpc_mocktest_4",
+    "score": 1,
+    "total": 101,
+    "answers": {
+      "43": 1,
+      "101": 7
+    },
+    "timeTaken": 15,
+    "userId": "1771616291504",
+    "_id": "1771616959657",
+    "createdAt": "2026-02-20T19:49:19.657Z"
+  },
+  {
+    "mockTestId": "rrb_ntpc_2026",
+    "score": 1,
+    "total": 100,
+    "answers": {
+      "1": 0,
+      "2": 3
+    },
+    "timeTaken": 125,
+    "userId": "507f1f77bcf86cd799439012",
+    "_id": "1771926118709",
+    "createdAt": "2026-02-24T09:41:58.709Z"
+  },
+  {
+    "mockTestId": "rrb_ntpc_2026",
+    "score": 4,
+    "total": 100,
+    "answers": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "100": 1
+    },
+    "timeTaken": 43,
+    "userId": "507f1f77bcf86cd799439012",
+    "_id": "1771926177193",
+    "createdAt": "2026-02-24T09:42:57.193Z"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "text": "Your question text here",
+    "options": ["Option A", "Option B", "Option C", "Option D"],
+    "correct": 0,
+    "subject": "Subject Name",
+    "marks": 1,
+    "explanation": "Optional explanation"
+  }
+]
